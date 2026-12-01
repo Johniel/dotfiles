@@ -17,7 +17,7 @@ brew install adr-tools
 brew install fzf
 
 git clone git@github.com:Johniel/.emacs.d.git
-git clone git@github.com:Johniel/contests.git
+git clone git@github.com:Johniel/competitive-programming.git
 mkdir ~/projects
 mkdir ~/workspace
 mkdir ~/memo
